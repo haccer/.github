@@ -19,7 +19,6 @@ A second computer that runs inside yours, with 70 tools I picked by hand. One sc
 
 <a href="https://github.com/twintproject/twint"><img src="https://img.shields.io/github/stars/twintproject/twint?style=for-the-badge&label=Twint%20stars&labelColor=000000&color=2563eb" alt="Twint's GitHub stars"></a>
 <a href="https://github.com/haccer/subjack"><img src="https://img.shields.io/github/stars/haccer/subjack?style=for-the-badge&label=subjack%20stars&labelColor=000000&color=0f766e" alt="subjack's GitHub stars"></a>
-<a href="https://www.kali.org/tools/subjack/"><img src="https://img.shields.io/badge/subjack-ships_in_Kali_Linux-0f766e?style=for-the-badge&labelColor=000000" alt="subjack ships in Kali Linux"></a>
 
 ### Learn to do this
 
